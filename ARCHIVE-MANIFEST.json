@@ -1,0 +1,24 @@
+{
+  "name": "BMSLinks",
+  "repo": "BMSLinks",
+  "version": "1.0.0",
+  "live": true,
+  "artifact": "artifacts/BMSLinks-1.0.0.jar",
+  "sha256": "e17fff24356a85409681d9e361b0f90b46efeff27ce553d2aceb0ebe67f14597",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "BMSLinks",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\bms_links_20261102\\BMSLinks.java",
+      "sha256": "ce58003c3a39dca03bd358763209dd8dbe6be5491a618b3d2d870a66205bb7ff",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\main_spawn_20261103\\BMSLinks-1.0.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\bms_links_20261102\\BMSLinks-1.0.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

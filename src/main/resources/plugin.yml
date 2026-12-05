@@ -1,0 +1,5 @@
+name: BMSLinks
+version: 1.0.0
+main: BMSLinks
+api-version: "1.21"
+load: POSTWORLD
